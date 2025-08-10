@@ -1,11 +1,71 @@
-/* 
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
 
-    You can write your own styles here...
-    
-    
-    ...Or you can use the import command to include 
-    other sylesheets into your bunde as well, e.j:
-    
-    import 'relative/path/to/stylesheet.scss';
+.traffic-light {
+  width: 60px;
+  background: black;
+  padding: 20px 10px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
 
-*/
+.light {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #444;
+  box-shadow: 0 0 8px #000;
+  transition: all 0.3s ease;
+  cursor: pointer; /* Añadido para mostrar que es clickeable */
+}
+
+.light:hover {
+  transform: scale(1.05); /* Efecto hover para mejor UX */
+}
+
+.light.active {
+  box-shadow: 0 0 20px currentColor;
+}
+
+.red.active {
+  background: red;
+}
+
+.yellow.active {
+  background: yellow;
+}
+
+.green.active {
+  background: green;
+}
+
+.purple.active {
+  background: purple;
+  box-shadow: 0 0 20px purple;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+}
+
+.controls button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background: #0056b3;
+}
