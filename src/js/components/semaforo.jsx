@@ -15,8 +15,13 @@ function Semaforo() {
   }
 
   return (
-    <div className="container">
+    
+    <div className="container1 col-sm-12">
+      <div>
+        <h1>TRAFFICT LIGHT</h1>
+      </div>
       <div className="traffic-light">
+        
         <div
           className={`light red ${activeLight === 'red' ? 'active' : ''}`}
           onClick={() => lightChange('red')}
@@ -45,19 +50,20 @@ function Semaforo() {
       </div>
 
       <div className="controls">
-        <button onClick={() => lightChange('red')}>Rojo</button>
-        <button onClick={() => lightChange('yellow')}>Amarillo</button>
-        <button onClick={() => lightChange('green')}>Verde</button>
-        <button onClick={() => setActiveLight('')}>Apagar</button>
-        <button onClick={extraLight} disabled={colorExtra}>
+        <div className="col-">
+        <button className="btnRed" onClick={() => lightChange('red')}>Rojo</button>
+        <button className="btnYellow" onClick={() => lightChange('yellow')}>Amarillo</button>
+        <button className="btnGreen" onClick={() => lightChange('green')}>Verde</button>
+        <button className="btnOff" onClick={() => setActiveLight('')}>Apagar</button>
+        <button className="btnInsert" onClick={extraLight} disabled={colorExtra}>
           Añadir color extra
         </button>
         {colorExtra && (
-          <button onClick={() => lightChange(extraColor)}>
+          <button className="btnPurple" onClick={() => lightChange(extraColor)}>
             Morado
           </button>
         )}
-        
+       </div>
       </div>
     </div>
   );
